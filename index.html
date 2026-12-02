@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Desk Clock</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Desk Clock</h1>
+      <p class="intro">
+        A quiet digital clock for your desk. Choose a city or your local time.
+      </p>
+      <label for="zone">Time zone</label
+      ><select id="zone">
+        <option value="local">Local time</option>
+        <option>Africa/Lagos</option>
+        <option>Europe/London</option>
+        <option>America/New_York</option>
+        <option>Asia/Tokyo</option></select
+      ><label><input type="checkbox" id="format" /> Use 12-hour time</label>
+      <p id="time" class="large" role="timer"></p>
+      <p id="date"></p>
+    </main>
+  </body>
+</html>
